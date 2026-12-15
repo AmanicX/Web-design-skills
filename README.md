@@ -93,7 +93,7 @@ python3 -m http.server 8173 --bind 127.0.0.1 --directory examples/site
 
 Open `http://127.0.0.1:8173/index.html` on that machine. Stop the server with Ctrl+C. This is a teaching fixture, not a site starter. Use only synthetic content. [Examples and failure switches](examples/README.md) · [WordPress setup](examples/wp/README.md) · [browser commands, results and limitations](VERIFICATION.md). Use the optional browser checks only with a reviewed local Playwright installation and matching browser. No downloads by the installer.
 
-![Mobile navigation during the non-fading open transition](evidence/1-375x667-1-2-middle.png)
+
 
 ## Maintenance
 

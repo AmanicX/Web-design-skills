@@ -1,0 +1,11 @@
+{
+  "scope":"","versions":"","baseline":"","exceptions":[],"fixes":[],
+  "gates":{
+    "scope":{"status":"NOT RUN"},"system":{"status":"NOT RUN"},
+    "layout":{"status":"NOT RUN"},"motion":{"status":"NOT RUN"},
+    "function":{"status":"NOT RUN"},"access":{"status":"NOT RUN"},
+    "assets":{"status":"NOT RUN"},"performance":{"status":"NOT RUN"},
+    "scene":{"status":"NOT RUN"},"wordpress":{"status":"NOT RUN"},
+    "security":{"status":"NOT RUN"},"operations":{"status":"NOT RUN"}
+  }
+}

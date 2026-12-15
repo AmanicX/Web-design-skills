@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "mode": "2d",
+  "aesthetic": {
+    "marketingNav": "pill",
+    "alignment": "balanced",
+    "surfaces": ["base", "alternate"],
+    "accent": "action",
+    "smoothAnchors": true
+  },
+  "required": {
+    "fades": false,
+    "nativeScroll": true,
+    "respectReducedMotion": true,
+    "checkWordPressFirst": true,
+    "securityBaseline": true,
+    "accessibility": "WCAG 2.2 AA review",
+    "visualQA": true
+  }
+}

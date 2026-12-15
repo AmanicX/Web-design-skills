@@ -1,0 +1,2 @@
+{"engine":"chromium","widths":[[320,568]],"routes":[{"path":"/broken.html","steps":[["key","Tab"],["capture","focus"]]}],
+ "checkLinks":true,"budget":{"encodedBody":50},"tokens":{".item":{"padding-top":["16px"],"font-size":["16px"],"border-radius":["0px"]}},"repeats":[".item"]}

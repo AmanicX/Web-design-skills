@@ -1,0 +1,2 @@
+{"forbiddenOrigins":["https://source.example.invalid"],"assets":[
+ {"path":"missing.glb","format":"glb","origin":"https://cdn.source.example.invalid/product.glb","license":"pending","placeholder":true,"approved":false,"variants":["orphan.webp"]}]}

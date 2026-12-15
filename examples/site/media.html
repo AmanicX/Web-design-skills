@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motion studies · Crease Works</title><link rel="stylesheet" href="base.css">
+<style>
+.pair {display:flex;flex-wrap:wrap;gap:1rem;padding:1rem;background:var(--warm)}
+.pair>* {width:min(100%,320px);height:auto;aspect-ratio:4/3}
+@media(min-width:48rem) and (min-height:40rem) and (prefers-reduced-motion:no-preference){
+ .pair{position:sticky;top:1rem}.chapter{min-height:65vh}
+}
+</style><script defer src="media.js"></script></head><body>
+<main class="shell work stack"><a href="index.html">Back to paper boat</a>
+<h1>Two ways to turn</h1><p>Compare eight stepped views with a continuous half-turn. Both show the pointed ends meeting at the keel. The peak stays upright while the near and far flaps trade places.</p>
+<div class="pair">
+ <img src="fold.svg" alt="Side view of a folded paper boat" width="320" height="240">
+ <canvas width="320" height="240" hidden aria-hidden="true"></canvas>
+ <video controls muted playsinline preload="metadata" poster="fold.svg" width="320" height="240" aria-label="Silent half-turn of the boat" src="turn.webm"></video>
+</div>
+<section class="chapter stack"><h2>Side to bow</h2><p>Scroll at a wide viewport to seek, or use the player to take control. The central triangle narrows toward an edge.</p></section>
+<section class="chapter stack"><h2>Bow to side</h2><p>The paper sides now trade places. Compare the wide view with the narrow opening.</p><a href="scene.html">Compare with live geometry</a></section>
+</main></body></html>

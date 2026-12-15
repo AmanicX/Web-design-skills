@@ -1,0 +1,5 @@
+{"widths":[[390,844],[1280,720]],"routes":[
+ {"path":"/scene.html","ready":"[data-state=ready]","steps":[["hover","canvas"],["click","#next"],["capture","turn"],["scroll",0.5],["capture","mid"],["scroll",1]]},
+ {"path":"/scene.html?test=failure","ready":"[data-state=failed]","steps":[["click","#retry"],["visible","[data-state=ready]"]]},
+ {"path":"/scene.html?test=slow","steps":[["visible","[data-state=ready]"]]}
+]}

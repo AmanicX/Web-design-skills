@@ -1,0 +1,1 @@
+{"widths":[[375,667]],"routes":[{"path":"/index.html","steps":[["click","#toggle"],["seek",0],["capture","start"],["seek",0.5],["capture","middle"],["seek",1],["capture","end"],["key","Escape"],["focused","#toggle"]]}]}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper boat study · Crease Works</title><link rel="stylesheet" href="base.css">
+<script defer src="ui.js"></script></head>
+<body><a class="skip" href="#main">Skip to study</a>
+<header class="shell"><nav aria-label="Main" class="rail">
+ <a class="brand" href="index.html">Crease Works</a>
+ <button id="toggle" hidden aria-controls="links" aria-expanded="false">Menu</button>
+ <div class="links" id="links"><a href="index.html" aria-current="page">Paper boat</a><a href="story.html">Fold sequence</a><a href="scene.html">3D viewer</a><a href="glass.html">Materials</a></div>
+</nav></header>
+<main id="main">
+ <section class="hero shell">
+  <div class="stack"><h1>A boat from one sheet.</h1>
+   <p class="intro">Explore the folds that turn a flat rectangle into a paper hull. Start with the long edge facing you.</p>
+   <a class="primary" href="#parts">Inspect the folds <span aria-hidden="true">↓</span></a>
+  </div>
+  <figure><img src="fold.svg" width="640" height="480" alt="Cream paper boat with two overlapping flaps below a pointed central fold.">
+   <figcaption>Study 01 &nbsp; / &nbsp; Paper boat, side view</figcaption></figure>
+ </section>
+ <section class="band" id="parts"><div class="shell row">
+  <h2>Three landmarks</h2>
+  <div class="stack">
+   <div class="tab-scroll" data-local-scroll><div class="tabs">
+    <a href="#keel">Keel</a><a href="#rim">Rim</a><a href="#point">Central point</a>
+   </div></div>
+   <div id="keel"><strong>Keel</strong><p>The long bottom crease sets the width of the hull. Pinch it flat so the boat can stand.</p></div>
+   <div id="rim"><strong>Rim</strong><p>The two outer flaps cross. Their exposed edges run from opposite corners toward the middle.</p></div>
+   <div id="point"><strong>Central point</strong><p>The triangular peak sits between the flaps. Open the hull gently to keep the point upright.</p></div>
+  </div>
+ </div></section>
+ <section class="shell row work"><div class="stack"><h2>Paper size</h2>
+  <details><summary>Which paper works well?</summary><p>Use a rectangular sheet that holds a crease. Offcuts work well for a trial fold.</p></details></div>
+  <form method="get" action="sizes.html"><label for="width">Sheet width in millimeters (50–500)</label>
+   <input id="width" type="number" min="50" max="500" step="1" required name="width">
+   <button>Find the halfway fold</button><output for="width" role="status"></output>
+   <noscript>Divide the sheet width by two, or open the measurement guide.</noscript>
+  </form>
+ </section>
+</main>
+<footer class="shell"><span>Crease Works · Folding studies</span><a href="study.html">See the layout study</a></footer>
+</body></html>

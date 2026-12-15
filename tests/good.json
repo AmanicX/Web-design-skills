@@ -1,0 +1,6 @@
+{
+  "engine":"chromium","widths":[[320,568],[390,844],[767,720],[768,720],[769,720],[1440,900]],
+  "routes":[{"path":"/index.html"},{"path":"/glass.html"},{"path":"/story.html","steps":[["scroll",0.5],["capture","half"],["scroll",1]]},{"path":"/stress.html"},{"path":"/scene.html?test=disabled","ready":"[data-state=failed]"}],
+  "axes":[".shell"],"tokens":{".primary":{"border-radius":["12px"],"padding-inline-start":["20px"]}},
+  "checkLinks":true,"budget":{"encodedBody":900000,"scriptBytes":153600,"cssBytes":61440,"imageBytes":512000}
+}

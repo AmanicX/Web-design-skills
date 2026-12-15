@@ -1,0 +1,7 @@
+# Example names only; replace with the project's actual server configuration.
+APP_ORIGIN=<local-or-approved-origin>
+DATABASE_URL=<server-side-secret-reference>
+IDENTITY_ISSUER=<provider-issuer>
+IDENTITY_CLIENT_ID=<registered-client>
+SESSION_KEY_REFERENCE=<server-key-manager-reference>
+PAYMENT_SANDBOX_REFERENCE=<sandbox-only-server-reference>

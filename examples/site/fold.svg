@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+ <defs>
+  <pattern id="rule" width="32" height="32" patternUnits="userSpaceOnUse">
+   <path d="M0 0H32M0 0V32" stroke="#fff2c9" stroke-width="1" opacity=".28"/>
+  </pattern>
+ </defs>
+ <rect width="640" height="480" fill="#ce592f"/>
+ <rect width="640" height="480" fill="url(#rule)"/>
+ <circle cx="320" cy="240" r="185" fill="none" stroke="#ffbd87" stroke-dasharray="4 7"/>
+ <path d="M88 355H538L423 382H191Z" fill="#89341f"/>
+ <path d="M65 212L310 264L575 198L457 350H190Z" fill="#d4b993"/>
+ <path d="M174 275L336 72L477 274Z" fill="#fff9e8"/>
+ <path d="M336 72L326 309L477 274Z" fill="#d9c5aa"/>
+ <path d="M65 212L457 350H190Z" fill="#fff6e2"/>
+ <path d="M575 198L190 350H457Z" fill="#f3e4c5"/>
+ <path d="M65 212L320 296M336 72L174 275M575 198L190 350" fill="none" stroke="#fffdf2" stroke-width="3"/>
+ <path d="M36 48H60M48 36V60M580 48H604M592 36V60M36 432H60M48 420V444M580 432H604M592 420V444" stroke="#ffe5c9" fill="none" stroke-width="2"/>
+</svg>

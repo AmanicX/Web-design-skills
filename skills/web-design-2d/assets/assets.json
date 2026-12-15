@@ -1,0 +1,9 @@
+{
+  "forbiddenOrigins": ["https://source.example.invalid"],
+  "assets": [{
+    "path": "art/fold.svg", "origin": "local:original", "creator": "Replace before use",
+    "license": "pending", "licenseUrl": "local:grant", "attribution": "pending",
+    "changes": "none", "slot": "guide / demonstration", "format": "svg",
+    "bytes": 0, "approved": false, "variants": []
+  }]
+}

@@ -1,0 +1,8 @@
+{
+ "forbiddenOrigins":["https://source.example.invalid"],
+ "assets":[
+  {"path":"site/fold.svg","origin":"local:original","creator":"Web Craft contributors","license":"MIT","licenseUrl":"local:LICENSE","attribution":"See suite LICENSE","changes":"Original vector drawing","slot":"guide hero, viewer poster and glass","format":"svg","bytes":1041,"approved":true,"variants":[]},
+  {"path":"site/boat.json","origin":"local:original","creator":"Web Craft contributors","license":"MIT","licenseUrl":"local:LICENSE","attribution":"See suite LICENSE","changes":"Original indexed triangle mesh","slot":"scene / model","format":"json","bytes":206,"approved":true,"model":{"originalBytes":206,"triangles":7,"materials":1,"textures":[]},"variants":[]},
+  {"path":"site/turn.webm","origin":"local:boat.json","creator":"Web Craft contributors","license":"MIT","licenseUrl":"local:LICENSE","attribution":"See suite LICENSE","changes":"Orthographic projection using examples/make_clip.py; 48 silent frames","slot":"media / seekable comparison","format":"webm","bytes":36857,"approved":true,"variants":[]}
+ ]
+}

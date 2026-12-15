@@ -1,0 +1,22 @@
+{
+  "name": "web-craft-suite",
+  "version": "1.0.0",
+  "license": "MIT",
+  "entry": "web-craft",
+  "skills": ["web-craft","web-design-2d","web-design-3d"],
+  "dependencies": {
+    "instructions": [],
+    "local_checks": "Python >=3.10 (stdlib)",
+    "browser_tested": ["Deno 2.9.8","Playwright 1.66.0-alpha-2026-11-18","Chromium 159.0.8154.6"],
+    "optional": ["Acorn 8.15.0 ESM","axe-core 4.x","PHP and WordPress","OpenCode v2","Pillow and FFmpeg for regenerating the demo clip"]
+  },
+  "required": [
+    "README.md","LICENSE","ARCHITECTURE.md","CHANGELOG.md","RESEARCH.md","VERIFICATION.md","package.py","install.py","tests/test_installer.py",
+    "skills/web-craft/scripts/browser.mjs","skills/web-craft/scripts/probe.mjs","skills/web-craft/scripts/check.py",
+    "skills/web-craft/scripts/syntax.mjs","skills/web-craft/scripts/route.py","skills/web-craft/assets/defaults.json",
+    "skills/web-craft/references/map.md","skills/web-craft/references/tools.md","examples/site/index.html",
+    "examples/site/scene.html","examples/site/turn.webm","examples/site/broken.html","examples/assets.json",
+    "examples/wp/fold-note/fold-note.php","examples/policy.py","tests/cases.json","tests/test_suite.py",
+    "tests/regression.mjs","tests/discovery.py","evidence/observed.json"
+  ]
+}

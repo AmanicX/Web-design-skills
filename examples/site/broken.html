@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deliberate failures · training only</title>
+<style>
+body{background:white;color:#ccc}button{width:14px;height:14px;padding:0;border-radius:3px}
+button:focus{outline:none}main{width:1900px}
+.item{padding:13px;font-size:17px;transition:opacity 2s}
+.item:hover{opacity:.4}
+@keyframes bad{from{opacity:.2}to{opacity:1}}
+h1{animation:bad 4s infinite alternate}
+</style>
+<main><h1>Intentionally broken</h1><button></button>
+<div class="item">Faint text</div><div class="item" style="width:155px;border-radius:29px">Odd size</div>
+<a href="missing-page.html">Known missing page</a><img src="absent.png" width="100" height="70"></main>
+<script src="broken.js"></script></html>

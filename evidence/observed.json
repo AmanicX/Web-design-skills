@@ -1,0 +1,347 @@
+{
+  "good": {
+    "timestamp": "2026-12-15T18:48:44.795Z",
+    "status": "PASS",
+    "engine": "chromium",
+    "version": "159.0.8154.6",
+    "runtime": "2.9.8",
+    "platform": "linux",
+    "scanner": "NOT RUN",
+    "configSHA256": "0a98393072c8836ee5b57a32fcc834d02a22d4f3ce3483a433e232e40e8bf3f2",
+    "expected": "PASS",
+    "runs": 30,
+    "states": 42,
+    "ruleCounts": {},
+    "images": [
+      "26-1440x900-1-0-initial.png",
+      "28-1440x900-1-1-half.png",
+      "2-320x568-1-0-initial.png"
+    ]
+  },
+  "viewer": {
+    "timestamp": "2026-12-15T18:48:44.861Z",
+    "status": "PASS",
+    "engine": "chromium",
+    "version": "159.0.8154.6",
+    "runtime": "2.9.8",
+    "platform": "linux",
+    "scanner": "NOT RUN",
+    "configSHA256": "f446ca8eeef0b82ab159f88fa70a02702160d38813fa8b4a79ce2e860e498e12",
+    "expected": "PASS",
+    "runs": 6,
+    "states": 16,
+    "ruleCounts": {},
+    "images": [
+      "4-1280x720-1-1-turn.png"
+    ]
+  },
+  "bad": {
+    "timestamp": "2026-12-15T18:55:14.906Z",
+    "status": "FAIL",
+    "engine": "chromium",
+    "version": "159.0.8154.6",
+    "runtime": "2.9.8",
+    "platform": "linux",
+    "scanner": "NOT RUN",
+    "configSHA256": "1f8f65a336420bdb6e24a9775883cea7861355ee94e09a67db8093ab644470a7",
+    "expected": "FAIL",
+    "runs": 1,
+    "states": 3,
+    "ruleCounts": {
+      "page-overflow": 3,
+      "bounds": 9,
+      "target": 6,
+      "name": 3,
+      "contrast": 6,
+      "token": 15,
+      "geometry": 3,
+      "image": 3,
+      "alt": 3,
+      "transition": 3,
+      "keyframe-alpha": 3,
+      "fade": 6,
+      "focus": 2
+    },
+    "images": [
+      "1-320x568-1-1-focus.png"
+    ],
+    "sample": [
+      {
+        "rule": "page-overflow",
+        "target": "html",
+        "reason": "1908 > 320",
+        "confidence": "high",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "bounds",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1)",
+        "reason": "x=8.0 to 1908.0",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "bounds",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > h1:nth-of-type(1)",
+        "reason": "x=8.0 to 1908.0",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "target",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > button:nth-of-type(1)",
+        "reason": "check size, spacing and exceptions",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "name",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > button:nth-of-type(1)",
+        "reason": "check computed accessible name",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "bounds",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+        "reason": "x=8.0 to 1908.0",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "contrast",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+        "reason": "solid estimate 1.606:1",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "token",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+        "reason": "padding-top: 13px; expected 16px",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "token",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+        "reason": "font-size: 17px; expected 16px",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "contrast",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2)",
+        "reason": "solid estimate 1.606:1",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "geometry",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2)",
+        "reason": "size .item 181,46 differs from body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) 1900,46",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "token",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2)",
+        "reason": "padding-top: 13px; expected 16px",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "token",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2)",
+        "reason": "font-size: 17px; expected 16px",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "token",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2)",
+        "reason": "border-radius: 29px; expected 0px",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "target",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > a:nth-of-type(1)",
+        "reason": "check size, spacing and exceptions",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "image",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > img:nth-of-type(1)",
+        "reason": "missing or not yet loaded",
+        "confidence": "high",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "alt",
+        "target": "body:nth-of-type(1) > main:nth-of-type(1) > img:nth-of-type(1)",
+        "reason": "missing alt attribute",
+        "confidence": "high",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "transition",
+        "target": ".item",
+        "reason": "explicit opacity or broad transition; confirm changing value",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "keyframe-alpha",
+        "target": "bad",
+        "reason": "check opacity keys: 0.2,1",
+        "confidence": "review",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "fade",
+        "target": "H1",
+        "reason": "animated alpha 0.2 to 1",
+        "confidence": "high",
+        "source": "/broken.html"
+      },
+      {
+        "rule": "fade",
+        "target": "BUTTON",
+        "reason": "animated alpha 0 to 1",
+        "confidence": "high",
+        "source": "/broken.html"
+      }
+    ],
+    "failures": [
+      "HTTP 404 /absent.png",
+      "console error",
+      "initial: page-overflow html",
+      "initial: bounds body:nth-of-type(1) > main:nth-of-type(1)",
+      "initial: bounds body:nth-of-type(1) > main:nth-of-type(1) > h1:nth-of-type(1)",
+      "initial: target body:nth-of-type(1) > main:nth-of-type(1) > button:nth-of-type(1)",
+      "initial: name body:nth-of-type(1) > main:nth-of-type(1) > button:nth-of-type(1)",
+      "initial: bounds body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+      "initial: contrast body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+      "initial: token body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+      "initial: token body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1)",
+      "initial: contrast body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2)",
+      "initial: geometry body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2)",
+      "initial: token body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2)",
+      "initial: token body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2)",
+      "initial: token body:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(2)",
+      "initial: target body:nth-of-type(1) > main:nth-of-type(1) > a:nth-of-type(1)",
+      "initial: image body:nth-of-type(1) > main:nth-of-type(1) > img:nth-of-type(1)",
+      "initial: alt body:nth-of-type(1) > main:nth-of-type(1) > img:nth-of-type(1)",
+      "initial: transition .item"
+    ]
+  },
+  "motion": {
+    "timestamp": "2026-12-15T18:53:32.164Z",
+    "status": "PASS",
+    "engine": "chromium",
+    "version": "159.0.8154.6",
+    "runtime": "2.9.8",
+    "platform": "linux",
+    "scanner": "NOT RUN",
+    "configSHA256": "78bde755320b8145f794a11b2e1c8e2b114f3ecc729b973004850ea60e790bf8",
+    "expected": "PASS",
+    "runs": 1,
+    "states": 5,
+    "ruleCounts": {},
+    "images": [
+      "1-375x667-1-2-middle.png"
+    ]
+  },
+  "lab": {
+    "timestamp": "2026-12-15T18:58:30.292Z",
+    "status": "PASS",
+    "engine": "chromium",
+    "version": "159.0.8154.6",
+    "runtime": "2.9.8",
+    "platform": "linux",
+    "scanner": "NOT RUN",
+    "configSHA256": "794d8d99eae86b1dd0c84bac31db90cbbded53cf62e5a9e3f9ce66bd6ecc8ac6",
+    "expected": "PASS",
+    "runs": 3,
+    "states": 5,
+    "ruleCounts": {},
+    "images": [
+      "1-1280x800-1-1-middle.png"
+    ]
+  },
+  "menu": {
+    "timestamp": "2026-12-15T18:55:14.919Z",
+    "status": "PASS",
+    "engine": "chromium",
+    "version": "159.0.8154.6",
+    "runtime": "2.9.8",
+    "platform": "linux",
+    "scanner": "NOT RUN",
+    "configSHA256": "796199d61c9bf5e996a5cc966a7a466b750cf131750f42c252eda6bee7299c48",
+    "expected": "PASS",
+    "runs": 1,
+    "states": 3,
+    "ruleCounts": {},
+    "images": []
+  },
+  "perf": {
+    "timestamp": "2026-12-15T18:51:08.911Z",
+    "status": "PASS",
+    "engine": "chromium",
+    "version": "159.0.8154.6",
+    "runtime": "2.9.8",
+    "platform": "linux",
+    "scanner": "NOT RUN",
+    "configSHA256": "9e95684c1ba3142312ece8ad73a2e2650f85ea67f153ab2337eea1b8172901c5",
+    "expected": "PASS",
+    "runs": 3,
+    "states": 3,
+    "ruleCounts": {},
+    "images": [],
+    "metrics": [
+      {
+        "encodedBody": 12284,
+        "scriptBytes": 3782,
+        "cssBytes": 4682,
+        "imageBytes": 1041,
+        "fontBytes": 0,
+        "maxLongTaskMs": 112
+      },
+      {
+        "encodedBody": 12284,
+        "scriptBytes": 3782,
+        "cssBytes": 4682,
+        "imageBytes": 1041,
+        "fontBytes": 0,
+        "maxLongTaskMs": 0
+      },
+      {
+        "encodedBody": 12284,
+        "scriptBytes": 3782,
+        "cssBytes": 4682,
+        "imageBytes": 1041,
+        "fontBytes": 0,
+        "maxLongTaskMs": 0
+      }
+    ],
+    "profile": "unthrottled host, synthetic local data only",
+    "cache": "fresh context per route, routing disables HTTP cache"
+  },
+  "expected-404": {
+    "timestamp": "2026-12-15T18:53:32.524Z",
+    "status": "PASS",
+    "engine": "chromium",
+    "version": "159.0.8154.6",
+    "runtime": "2.9.8",
+    "platform": "linux",
+    "scanner": "NOT RUN",
+    "configSHA256": "f744ff117a2d8bfdc9066f47630cdb15d32698219b3d56022fbe42e2ebbd73f2",
+    "expected": "PASS",
+    "runs": 1,
+    "states": 1,
+    "ruleCounts": {},
+    "images": []
+  }
+}

@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materials · Crease Works</title><link rel="stylesheet" href="base.css">
+<style>
+.sample {background:#c95e35 url(fold.svg) center/cover;padding:clamp(1rem,5vw,4rem);display:grid;gap:4rem}
+.glass {color:#163831;background:#fcf9ef;padding:1.25rem;border-radius:1rem;border:1px solid #ffffff96;box-shadow:0 .5rem 1.5rem #30150c27}
+.glass a {color:inherit}
+.night {color:white;background:#163831;border-radius:1rem 1rem 0 0}
+@supports(backdrop-filter:blur(10px)){
+ .glass {background:rgb(252 249 239/.86);backdrop-filter:blur(10px)}
+ .night {background:rgb(22 56 49/.88)}
+}
+.sample:has(#solid:checked) .glass {background:#fcf9ef;backdrop-filter:none;color:#163831}
+.sample:has(#solid:checked) .night {background:#163831;color:white}
+.switch {background:#fcf9ef;padding:.5rem;display:flex;align-items:center;gap:1rem}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more),(prefers-reduced-motion:reduce){
+ .glass {background:#fcf9ef;backdrop-filter:none}.night {background:#163831}
+}
+@media(forced-colors:active){.glass{background:Canvas;color:CanvasText;backdrop-filter:none;box-shadow:none}}
+</style></head><body><main class="shell stack work"><h1>Material tests</h1>
+<div class="sample">
+ <label class="switch"><input type="checkbox" id="solid"> Compare opaque surfaces</label>
+ <nav aria-label="Study" class="glass rail"><a href="index.html">Paper boat</a><a href="scene.html">3D viewer</a></nav>
+ <details class="glass"><summary>Light panel</summary><p>Check the type where a pale flap crosses the orange field.</p></details>
+ <section class="night glass stack"><h2>Dark sheet</h2><p>Compare the edges and focus ring on the same artwork.</p><a href="story.html">Open fold sequence</a></section>
+</div></main></body></html>

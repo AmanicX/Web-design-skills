@@ -1,0 +1,1 @@
+{"widths":[[1280,800]],"routes":[{"path":"/media.html","ready":"canvas","steps":[["scroll",0.5],["videoAt",0.5],["capture","middle"],["scroll",1],["videoAt",1]]},{"path":"/study.html"},{"path":"/sizes.html"}]}
